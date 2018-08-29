@@ -3,6 +3,7 @@ Welcome to the ika wiki!
 # version
 
 version 0.1 batch app
+
 version 0.2 discord bot app
 
 # readme
