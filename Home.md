@@ -22,6 +22,6 @@ version 0.2 discord bot app
 #### 時間
 
 ```
-今
-次
+今の
+次の
 ```
