@@ -2,9 +2,11 @@ Welcome to the ika wiki!
 
 # version
 
-version 0.1 batch app
+v0.1 batch app
 
-version 0.2 discord bot app
+v0.2 discord bot app
+
+v0.3 discord status coop
 
 # readme
 
